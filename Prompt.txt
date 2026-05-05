@@ -1,0 +1,26 @@
+BEST SIMPLE PROJECT (Perfect for Demo)
+🌐 Static Website + CI/CD (Recommended)
+
+👉 This is the simplest + cleanest DevOps demo
+
+💡 Project idea:
+Simple Portfolio Website / Landing Page
+Using simple react or node
+⚙️ What you will demonstrate
+
+Even though project is simple, you will show:
+
+🔹 1. GitHub usage
+Code stored in repo
+Proper commits
+🔹 2. CI Pipeline (Auto Build Check)
+Use GitHub Actions
+Runs on every push
+🔹 3. CD Pipeline (Auto Deploy)
+Deploy automatically to:
+Vercel
+
+👉 This directly shows:
+
+Continuous Integration
+Continuous Deployment
